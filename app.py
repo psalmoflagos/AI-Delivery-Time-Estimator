@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 # Application heading
-st.title("  Smart Delivery Time Estimator")
+st.title("   Delivery Time Estimator")
 
 st.write(
     "Estimate how long a food delivery will take "
